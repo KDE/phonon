@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-11 22:56+0200\n"
+"PO-Revision-Date: 2026-12-19 10:02+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -31,7 +31,7 @@ msgid ""
 "<html>Switching to the audio playback device <b>%1</b><br/>which just became "
 "available and has higher preference.</html>"
 msgstr ""
-"<html>Выполнено переключение на только что подключенное устройство <b>%1</b>,"
+"<html>Выполнено переключение на только что подключённое устройство <b>%1</b>,"
 "<br/>имеющее больший приоритет чем текущее.</html>"
 
 #: audiooutput.cpp:497 audiooutput.cpp:515
